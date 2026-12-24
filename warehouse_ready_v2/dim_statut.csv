@@ -1,0 +1,6 @@
+statut_id,libelle
+1,Cancelled
+2,Complete
+3,Processing
+4,Returned
+5,Shipped

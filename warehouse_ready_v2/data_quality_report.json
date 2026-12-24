@@ -1,0 +1,32 @@
+{
+  "row_counts": {
+    "dim_client": 100000,
+    "dim_produit": 29120,
+    "dim_centre_distribution": 10,
+    "dim_date": 1838,
+    "dim_statut": 5,
+    "fact_ventes": 181759,
+    "rejets": 0
+  },
+  "orphan_foreign_keys": {
+    "client_id": 0,
+    "produit_id": 0,
+    "centre_distribution_id": 0,
+    "date_id": 0,
+    "statut_id": 0
+  },
+  "reconciliation": {
+    "source_sale_price_sum": 10827118.91,
+    "fact_ventes_montant_sum": 10827118.9,
+    "difference": 0.01,
+    "status": "OK"
+  },
+  "kpis": {
+    "date_min": "2019-01-06",
+    "date_max": "2024-01-17",
+    "ca_brut": 10827118.9,
+    "ca_net": 8127336.71,
+    "marge_nette": 4217360.63,
+    "commandes_nettes": 94087
+  }
+}

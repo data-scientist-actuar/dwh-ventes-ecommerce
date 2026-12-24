@@ -1,0 +1,17 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# macOS metadata
+.DS_Store
+__MACOSX/
+
+# Large raw/intermediate datasets (exceed GitHub size limits)
+data/
+*.zip
+
+# Keep light docs, code, SQL, and PPTX; uncomment below to also skip CSV outputs
+# warehouse_ready/
+# warehouse_ready_v2/
